@@ -165,8 +165,6 @@
 
 ## NeurIPS-2026
 
-* Bug or Feature$^2$: Weight Drift, Activation Sparsity, and Spikes \[[paper](https://openreview.net/forum?id=o1pategtiw)]
-
 * LongSpike: Fractional Order Spiking State Space Models for Efficient Long Sequence Learning \[[paper](https://openreview.net/forum?id=jkIua01azq)]
 
 * Distributed-Order Fractional Spiking Neural Network \[[paper](https://openreview.net/forum?id=SDhAA8uvvX)]
@@ -180,8 +178,6 @@
 * Beyond Low-Pass Dynamics: Frequency-Selective Spiking Reservoirs with Resonant Neurons \[[paper](https://openreview.net/forum?id=w4gGQ1ybW6)]
 
 * NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition \[[paper](https://openreview.net/forum?id=uKMBVkBuxL)]
-
-* Grokking or Glitching? How Low-Precision Drives Slingshot Loss Spikes \[[paper](https://openreview.net/forum?id=fs99JEN6m5)]
 
 * Omni-SpikeDet: A Spiking Open-World Detector with Dynamic Text–Image Alignment \[[paper](https://openreview.net/forum?id=Rkd6BFx0pt)]
 
@@ -199,13 +195,7 @@
 
 * Spikes as Detectors: Phase-Conditioned Spiking Dynamics for Time-Series Anomaly Detection \[[paper](https://openreview.net/forum?id=U8hMwVUl0r)]
 
-* Rethinking in Spikes: Mitigating Hallucinations in MDLMs with Step-Aware Decoding \[[paper](https://openreview.net/forum?id=NS7JAOxOVv)]
-
-* SpikeSSL: A Universal Spike Inference Framework with Dynamics-Informed State-Space Layers \[[paper](https://openreview.net/forum?id=H9vWJVIOyQ)]
-
 * Causal pieces: analysing and improving spiking neural networks piece by piece \[[paper](https://openreview.net/forum?id=vmQvISAYfP)]
-
-* Decomposing SGD Dynamics in Neural Networks: Teacher-Induced Spikes and Variance Inflation \[[paper](https://openreview.net/forum?id=pCMDLPWcuw)]
 
 * Signal-Adaptive Trust Regions for Gradient-Free Optimization of Recurrent Spiking Neural Networks \[[paper](https://openreview.net/forum?id=ewv4YcAxRj)]
 
@@ -216,8 +206,6 @@
 * Efficient Training of Deep Spiking Neural Networks with Input-Driven Derivative-Free Updates \[[paper](https://openreview.net/forum?id=Q8vwmOQdzh)]
 
 * SpikeSTAG: A Dendritic Compartmental Spiking Graph Network for Multivariate Time-Series Forecasting \[[paper](https://openreview.net/forum?id=L0HRufAy5B)]
-
-* Attention Sinks as Spectral Spikes: A Mechanism Analysis of Gated Attention \[[paper](https://openreview.net/forum?id=KJKRoPhwQg)]
 
 * Spike-SFT: Selective Parameter Enhancement and Fusion for Efficient Spiking Neural Networks \[[paper](https://openreview.net/forum?id=3Td9h2rVyH)]
 
@@ -234,8 +222,6 @@
 * SICAF: Time-Varying Focus Bottleneck for Self-Supervised Event-Based Optical Flow with Spiking Neural Network \[[paper](https://openreview.net/forum?id=SNh0Hj5bcG)]
 
 * Decoupling Label Shift and Surrogate Gradient Errors for Robust Federated Spiking Neural Networks \[[paper](https://openreview.net/forum?id=DuuJjNysv1)]
-
-* Capturing Membrane Dynamics and Spike Timing of Human Neurons at Scale using Neural Operators \[[paper](https://openreview.net/forum?id=sxhx4suoIl)]
 
 * When evolution cheats: Frozen-weights Baselines reveal static-solvers interference in evolved plastic spiking neural networks \[[paper](https://openreview.net/forum?id=eM1YG0hXNB)]
 
@@ -403,9 +389,9 @@
 
 * GT-SNT: A Linear-Time Transformer for Large-Scale Graphs via Spiking Node Tokenization \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/38667)] \[[code](https://github.com/Yasoz/PLGF) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2025-11-19]
 
-* Pseudo-Spiking Neurons: A Noise-Based Training Framework for Heterogeneous-Latency Spiking Neural Networks \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/40086)] \[[code](https://github.com/deng-ai-lab/PseudoSNN) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-01-13]
+* S³: Spiking Neurons as an Isolating Segmenter for Brain Signal Decoding \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/38869)] \[[code](https://github.com/MChen808/S3) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2026-04-03]
 
-* S³: Spiking Neurons as an Isolating Segmenter for Brain Signal Decoding \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/38869)] \[[code](https://github.com/MChen808/S3) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2026-04-03]
+* Pseudo-Spiking Neurons: A Noise-Based Training Framework for Heterogeneous-Latency Spiking Neural Networks \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/40086)] \[[code](https://github.com/deng-ai-lab/PseudoSNN) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-01-13]
 
 * Dynamic Weight Adaptation in Spiking Neural Networks Inspired by Biological Homeostasis \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/40146)] \[[code](https://github.com/Zyunduo/AAAI_2026_DWAM) ⭐ 0 | 🐛 0 | 📅 2025-11-14]
 
@@ -1665,4 +1651,4 @@ Thank the repo or blogs for their contributions to the collection of papers from
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._

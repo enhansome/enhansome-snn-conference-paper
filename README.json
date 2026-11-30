@@ -168,6 +168,27 @@
             },
             {
               "node_type": "item",
+              "title": "S³: Spiking Neurons as an Isolating Segmenter for Brain Signal Decoding [paper",
+              "description": "MChen808/S3",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[AAAI-2026] S3: Spiking Neurons as an Isolating Segmenter for Brain Signal Decoding",
+                "homepage": null,
+                "id": 1093588993,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-04-03T12:00:52Z",
+                "open_issues": 1,
+                "owner": "MChen808",
+                "repo": "S3",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T20:56:32.014Z"
+            },
+            {
+              "node_type": "item",
               "title": "Pseudo-Spiking Neurons: A Noise-Based Training Framework for Heterogeneous-Latency Spiking Neural Networks [paper",
               "description": "deng-ai-lab/PseudoSNN",
               "children": [],
@@ -183,27 +204,6 @@
                 "owner": "deng-ai-lab",
                 "repo": "PseudoSNN",
                 "stars": 3,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T20:56:32.014Z"
-            },
-            {
-              "node_type": "item",
-              "title": "S³: Spiking Neurons as an Isolating Segmenter for Brain Signal Decoding [paper",
-              "description": "MChen808/S3",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "[AAAI-2026] S3: Spiking Neurons as an Isolating Segmenter for Brain Signal Decoding",
-                "homepage": null,
-                "id": 1093588993,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-04-03T12:00:52Z",
-                "open_issues": 1,
-                "owner": "MChen808",
-                "repo": "S3",
-                "stars": 2,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:56:32.014Z"
@@ -3776,7 +3776,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:57:56.762Z",
+    "last_updated": "2026-11-30T22:42:17.284Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔥  This repository compiles research papers (from top-tier conferences and journals) and code implementations in the field of Spiking Neural Networks (SNNs). 本仓库收集了脉冲神经网络领域的顶会顶刊论文和代码，正在持续更新中。",
@@ -3784,11 +3784,11 @@
       "id": 618259843,
       "language": "HTML",
       "license": "MIT",
-      "last_commit": "2026-10-09T13:26:59Z",
+      "last_commit": "2026-11-30T03:25:46Z",
       "open_issues": 1,
       "owner": "AXYZdong",
       "repo": "awesome-snn-conference-paper",
-      "stars": 474,
+      "stars": 475,
       "topics": [
         "awesome",
         "awesome-list",
@@ -3801,7 +3801,7 @@
         "spiking-neural-networks"
       ]
     },
-    "original_repository_sha": "8b3997cb121685ef085cfc76e08bd36060d4b53f",
+    "original_repository_sha": "d6f2489e33d08ee0d21c3628ca713f1dcccc8251",
     "enhanced_repository": "enhansome/enhansome-snn-conference-paper",
     "enhanced_repository_description": null,
     "title": "Awesome SNN Conference Paper with stars"
