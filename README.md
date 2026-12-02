@@ -387,9 +387,9 @@
 
 * LAS: Loss-less ANN-SNN Conversion for Fully Spike-Driven Large Language Models \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/37151)] \[[code](https://github.com/hacilab/P3HF) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2025-12-07]
 
-* GT-SNT: A Linear-Time Transformer for Large-Scale Graphs via Spiking Node Tokenization \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/38667)] \[[code](https://github.com/Yasoz/PLGF) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2025-11-19]
+* S³: Spiking Neurons as an Isolating Segmenter for Brain Signal Decoding \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/38869)] \[[code](https://github.com/MChen808/S3) ⭐ 4 | 🐛 1 | 🌐 Python | 📅 2026-04-03]
 
-* S³: Spiking Neurons as an Isolating Segmenter for Brain Signal Decoding \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/38869)] \[[code](https://github.com/MChen808/S3) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2026-04-03]
+* GT-SNT: A Linear-Time Transformer for Large-Scale Graphs via Spiking Node Tokenization \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/38667)] \[[code](https://github.com/Yasoz/PLGF) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2025-11-19]
 
 * Pseudo-Spiking Neurons: A Noise-Based Training Framework for Heterogeneous-Latency Spiking Neural Networks \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/40086)] \[[code](https://github.com/deng-ai-lab/PseudoSNN) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-01-13]
 
@@ -867,7 +867,7 @@
 
 ## IJCAI-2024
 
-* TIM: An Efficient Temporal Interaction Module for Spiking Transformer \[[arxiv](https://arxiv.org/abs/2401.11687v3)] \[[paper with code](https://paperswithcode.com/paper/tim-an-efficient-temporal-interaction-module)] \[[code](https://github.com/BrainCog-X/Brain-Cog/tree/main/examples/TIM) ⭐ 679 | 🐛 31 | 🌐 Python | 📅 2025-11-06]
+* TIM: An Efficient Temporal Interaction Module for Spiking Transformer \[[arxiv](https://arxiv.org/abs/2401.11687v3)] \[[paper with code](https://paperswithcode.com/paper/tim-an-efficient-temporal-interaction-module)] \[[code](https://github.com/BrainCog-X/Brain-Cog/tree/main/examples/TIM) ⭐ 681 | 🐛 31 | 🌐 Python | 📅 2025-11-06]
 
 * Learning a Spiking Neural Network for Efficient Image Deraining  \[[arxiv](https://arxiv.org/abs/2405.06277v1)] \[[paper with code](https://paperswithcode.com/paper/learning-a-spiking-neural-network-for)] \[[code](https://github.com/mingtian99/esdnet) ⭐ 80 | 🐛 9 | 🌐 Python | 📅 2025-07-07]
 
@@ -961,7 +961,7 @@
 
 * Learning Delays in Spiking Neural Networks using Dilated Convolutions with Learnable Spacings \[[paper](https://iclr.cc/virtual/2024/poster/19447)] \[[arxiv](https://arxiv.org/abs/2306.17670)] \[[paper with code](https://paperswithcode.com/paper/learning-delays-in-spiking-neural-networks)] \[[code](https://github.com/thvnvtos/snn-delays) ⭐ 71 | 🐛 0 | 🌐 Python | 📅 2024-04-24] \[[openreview](https://openreview.net/forum?id=4r2ybzJnmN)]
 
-* Hebbian Learning based Orthogonal Projection for Continual Learning of Spiking Neural Networks \[[paper](https://iclr.cc/virtual/2024/poster/18815)] \[[arxiv](https://arxiv.org/abs/2402.11984)] \[[paper with code](https://paperswithcode.com/paper/hebbian-learning-based-orthogonal-projection)] \[[code](https://github.com/pkuxmq/hlop-snn) ⭐ 44 | 🐛 0 | 🌐 Python | 📅 2024-02-20] \[[openreview](https://openreview.net/forum?id=MeB86edZ1P)]
+* Hebbian Learning based Orthogonal Projection for Continual Learning of Spiking Neural Networks \[[paper](https://iclr.cc/virtual/2024/poster/18815)] \[[arxiv](https://arxiv.org/abs/2402.11984)] \[[paper with code](https://paperswithcode.com/paper/hebbian-learning-based-orthogonal-projection)] \[[code](https://github.com/pkuxmq/hlop-snn) ⭐ 45 | 🐛 0 | 🌐 Python | 📅 2024-02-20] \[[openreview](https://openreview.net/forum?id=MeB86edZ1P)]
 
 * A Graph is Worth 1-bit Spikes: When Graph Contrastive Learning Meets Spiking Neural Networks \[[paper](https://iclr.cc/virtual/2024/poster/18850)] \[[arxiv](https://arxiv.org/abs/2305.19306)] \[[paper with code](https://paperswithcode.com/paper/a-graph-is-worth-1-bit-spikes-when-graph)] \[[code](https://github.com/edisonleeeee/spikegcl) ⭐ 33 | 🐛 1 | 🌐 Python | 📅 2024-05-08] \[[openreview](https://openreview.net/forum?id=LnLySuf1vp)]
 
@@ -1187,7 +1187,7 @@
 
 ## IJCAI-2023
 
-* Enhancing Efficient Continual Learning with Dynamic Structure Development of Spiking Neural Networks \[[paper](https://www.ijcai.org/proceedings/2023/334)] \[[arxiv](https://arxiv.org/abs/2308.04749)] \[[paper with code](https://paperswithcode.com/paper/enhancing-efficient-continual-learning-with)] \[[code](https://github.com/braincog-x/brain-cog) ⭐ 679 | 🐛 31 | 🌐 Python | 📅 2025-11-06]
+* Enhancing Efficient Continual Learning with Dynamic Structure Development of Spiking Neural Networks \[[paper](https://www.ijcai.org/proceedings/2023/334)] \[[arxiv](https://arxiv.org/abs/2308.04749)] \[[paper with code](https://paperswithcode.com/paper/enhancing-efficient-continual-learning-with)] \[[code](https://github.com/braincog-x/brain-cog) ⭐ 681 | 🐛 31 | 🌐 Python | 📅 2025-11-06]
 
 * Learnable Surrogate Gradient for Direct Training Spiking Neural Networks \[[paper](https://www.ijcai.org/proceedings/2023/335)]
 
@@ -1385,7 +1385,7 @@
 
 ## ICLR-2022
 
-* Temporal Efficient Training of Spiking Neural Network via Gradient Re-weighting \[[paper](https://iclr.cc/virtual/2022/poster/6033)] \[[arxiv](https://arxiv.org/abs/2202.11946)] \[[paper with code](https://paperswithcode.com/paper/temporal-efficient-training-of-spiking-neural-1)] \[[code](https://github.com/gus-lab/temporal_efficient_training) ⭐ 76 | 🐛 3 | 🌐 Python | 📅 2025-07-16] \[[openreview](https://openreview.net/forum?id=_XNtisL32jv)]
+* Temporal Efficient Training of Spiking Neural Network via Gradient Re-weighting \[[paper](https://iclr.cc/virtual/2022/poster/6033)] \[[arxiv](https://arxiv.org/abs/2202.11946)] \[[paper with code](https://paperswithcode.com/paper/temporal-efficient-training-of-spiking-neural-1)] \[[code](https://github.com/gus-lab/temporal_efficient_training) ⭐ 77 | 🐛 3 | 🌐 Python | 📅 2025-07-16] \[[openreview](https://openreview.net/forum?id=_XNtisL32jv)]
 
 * Optimal ANN-SNN Conversion for High-accuracy and Ultra-low-latency Spiking Neural Networks \[[paper](https://iclr.cc/virtual/2022/poster/5899)] \[[arxiv](https://arxiv.org/abs/2303.04347)] \[[paper with code](https://paperswithcode.com/paper/optimal-ann-snn-conversion-for-high-accuracy-1)] \[[code](https://github.com/putshua/SNN_conversion_QCFS) ⭐ 63 | 🐛 4 | 🌐 Python | 📅 2023-08-31] \[[openreview](https://openreview.net/forum?id=7B3IJMM1k_M)]
 
@@ -1651,4 +1651,4 @@ Thank the repo or blogs for their contributions to the collection of papers from
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

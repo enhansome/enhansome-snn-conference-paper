@@ -147,27 +147,6 @@
             },
             {
               "node_type": "item",
-              "title": "GT-SNT: A Linear-Time Transformer for Large-Scale Graphs via Spiking Node Tokenization [paper",
-              "description": "Yasoz/PLGF",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Implementation for AAAI 2026 paper: Boosting Fine-Grained Urban Flow Inference via Lightweight Architecture and Focalized Optimization",
-                "homepage": null,
-                "id": 1093390196,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2025-11-19T07:58:43Z",
-                "open_issues": 0,
-                "owner": "Yasoz",
-                "repo": "PLGF",
-                "stars": 3,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T20:56:32.014Z"
-            },
-            {
-              "node_type": "item",
               "title": "S³: Spiking Neurons as an Isolating Segmenter for Brain Signal Decoding [paper",
               "description": "MChen808/S3",
               "children": [],
@@ -182,6 +161,27 @@
                 "open_issues": 1,
                 "owner": "MChen808",
                 "repo": "S3",
+                "stars": 4,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T20:56:32.014Z"
+            },
+            {
+              "node_type": "item",
+              "title": "GT-SNT: A Linear-Time Transformer for Large-Scale Graphs via Spiking Node Tokenization [paper",
+              "description": "Yasoz/PLGF",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Implementation for AAAI 2026 paper: Boosting Fine-Grained Urban Flow Inference via Lightweight Architecture and Focalized Optimization",
+                "homepage": null,
+                "id": 1093390196,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2025-11-19T07:58:43Z",
+                "open_issues": 0,
+                "owner": "Yasoz",
+                "repo": "PLGF",
                 "stars": 3,
                 "topics": []
               },
@@ -716,7 +716,7 @@
                 "open_issues": 31,
                 "owner": "BrainCog-X",
                 "repo": "Brain-Cog",
-                "stars": 679,
+                "stars": 681,
                 "topics": [
                   "brain-inspired-ai",
                   "brain-inspired-computation",
@@ -1177,7 +1177,7 @@
                 "open_issues": 0,
                 "owner": "pkuxmq",
                 "repo": "HLOP-SNN",
-                "stars": 44,
+                "stars": 45,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:56:32.014Z"
@@ -2168,7 +2168,7 @@
                 "open_issues": 31,
                 "owner": "BrainCog-X",
                 "repo": "Brain-Cog",
-                "stars": 679,
+                "stars": 681,
                 "topics": [
                   "brain-inspired-ai",
                   "brain-inspired-computation",
@@ -2776,7 +2776,7 @@
                 "open_issues": 3,
                 "owner": "brain-intelligence-lab",
                 "repo": "temporal_efficient_training",
-                "stars": 76,
+                "stars": 77,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:56:32.014Z"
@@ -3776,7 +3776,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T22:42:17.284Z",
+    "last_updated": "2026-12-02T07:02:02.781Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔥  This repository compiles research papers (from top-tier conferences and journals) and code implementations in the field of Spiking Neural Networks (SNNs). 本仓库收集了脉冲神经网络领域的顶会顶刊论文和代码，正在持续更新中。",
